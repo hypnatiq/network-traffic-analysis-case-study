@@ -12,7 +12,7 @@ I used passive packet capture. I did not scan, probe, exploit, or modify the rem
 
 This case study shows how I approach a network question without forcing a conclusion: define the capture window, preserve the original evidence, convert packet data into something searchable, filter by protocol and destination, separate observed traffic from assumptions, and write down the next evidence needed.
 
-I use this controlled case study on my own system to build practical skills in packet analysis, filtering, evidence review, and network troubleshooting while working toward a junior network engineer role.
+I use this controlled case study on my own system to build practical skills in packet analysis, filtering, evidence review, and network troubleshooting.
 
 ## What I built
 
