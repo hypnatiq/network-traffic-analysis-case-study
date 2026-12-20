@@ -1,22 +1,18 @@
-# AstrasGZ Network Traffic Analysis Case Study
+# AstrasGunZ Network Traffic Analysis Case Study
 
 ## What I wanted to understand
 
-In July 2026, I wanted to see what network activity occurred while I used the AstrasGZ game client on my own Windows PC.
+In July 2026, I used Wireshark to review network activity on my Windows PC while playing GunZ with the AstrasGZ game client. I wanted to see where the traffic went and whether the capture could tell me which application opened each connection.
 
-Bitdefender remained active for endpoint protection. This review answered a different question: what connections and traffic patterns appeared while the client was running?
-
-I used passive packet capture. I did not scan, probe, exploit, or modify the remote service.
+Bitdefender remained active. I captured traffic passively on my own PC. I did not scan, probe, exploit or modify the remote service.
 
 ## What I worked on
 
-This case study shows how I approach a network question without forcing a conclusion: define the capture window, preserve the original evidence, convert packet data into something searchable, filter by protocol and destination, separate observed traffic from assumptions, and write down the next evidence needed.
-
-I use this controlled case study on my own system to build practical skills in packet analysis, filtering, evidence review, and network troubleshooting.
+I recorded three sessions so I could compare normal background traffic with what happened when I launched the client and kept the client running. I kept the original captures for comparison.
 
 ## What I built
 
-I captured three network windows, converted the longest PCAPNG capture into a structured CSV, and imported all 120,656 packet records into a local Flask and SQLite log aggregator.
+I converted the longest PCAPNG capture into a CSV file and imported all 120,656 packet records into a local Flask and SQLite viewer. I could then filter by protocol, port, destination and time.
 
 The converted dataset contained 16 fields, including timestamp, packet number, packet length, protocol, IPv4 and IPv6 addresses, TCP and UDP ports, DNS names, HTTP host information, and TLS server names.
 
@@ -48,7 +44,7 @@ The selected synthetic HypNO example uses the approved label `Not flagged by res
 
 ## Why this matters
 
-The useful result was a repeatable method:
+I use the following steps when I need to review another capture.
 
 1. Record a baseline.
 2. Capture the launch window.
