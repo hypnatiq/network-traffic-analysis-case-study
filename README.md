@@ -2,7 +2,7 @@
 
 ## What I wanted to understand
 
-In July 2026, I used Wireshark to review network activity on my Windows PC while playing GunZ with the AstrasGZ game client. I wanted to see where the traffic went and whether the capture could tell me which application opened each connection.
+In July 2026, I used Wireshark to see where my Windows PC sent traffic while I played GunZ with the AstrasGZ client. I could see the destinations in the capture. To tell which application opened a connection, I still needed to match it to a process on the PC. That question helped shape HypNO.
 
 Bitdefender remained active. I captured traffic passively on my own PC. I did not scan, probe, exploit or modify the remote service.
 
