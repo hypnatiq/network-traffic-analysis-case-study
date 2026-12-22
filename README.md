@@ -2,7 +2,9 @@
 
 ## What I wanted to understand
 
-In July 2026, I used Wireshark to see where my Windows PC sent traffic while I played GunZ with the AstrasGZ client. I could see the destinations in the capture. To tell which application opened a connection, I still needed to match it to a process on the PC. That question helped shape HypNO.
+In July 2026, I reviewed three Wireshark captures from my Windows PC to see where traffic went while I played GunZ with the AstrasGZ client. I imported 120,656 packet records from the longest capture into a Flask and SQLite viewer so I could compare activity by time, port and destination.
+
+The captures showed where the packets went. To identify the application, I still needed to match each connection to a Windows process. That question helped shape HypNO.
 
 Bitdefender remained active. I captured traffic passively on my own PC. I did not scan, probe, exploit or modify the remote service.
 
@@ -12,7 +14,7 @@ I recorded three sessions so I could compare normal background traffic with what
 
 ## What I built
 
-I converted the longest PCAPNG capture into a CSV file and imported all 120,656 packet records into a local Flask and SQLite viewer. I could then filter by protocol, port, destination and time.
+I converted the longest PCAPNG capture to CSV before importing it. The viewer let me filter the records by protocol, port, destination and time.
 
 The converted dataset contained 16 fields, including timestamp, packet number, packet length, protocol, IPv4 and IPv6 addresses, TCP and UDP ports, DNS names, HTTP host information, and TLS server names.
 
